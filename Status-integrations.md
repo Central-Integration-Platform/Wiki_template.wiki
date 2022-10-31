@@ -38,7 +38,7 @@ td
 	{padding:0px;
 	mso-ignore:padding;
 	color:black;
-	font-size:11.0pt;
+	font-size:9.0pt;
 	font-weight:400;
 	font-style:normal;
 	text-decoration:none;
