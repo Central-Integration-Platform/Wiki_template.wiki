@@ -125,5 +125,7 @@ td
 
 
 </body>
+[SatusIntegrasjonerV2.xlsx](https://github.com/Central-Integration-Platform/Wiki_template/files/9919142/SatusIntegrasjonerV2.xlsx)
+
 
 </html>
